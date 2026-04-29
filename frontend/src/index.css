@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .glass-panel {
+        @apply bg-white bg-opacity-90 backdrop-blur-md shadow-xl rounded-2xl border border-white border-opacity-20;
+    }
+}

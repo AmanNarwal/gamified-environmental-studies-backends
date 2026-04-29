@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start MERN Stack",
+			"type": "shell",
+			"command": "cd backend && start npm run dev & cd ../frontend && start npm run dev",
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Start MERN Stack",
+			"type": "shell",
+			"command": "Start-Process npm -ArgumentList \"run dev\" -WorkingDirectory backend; Start-Process npm -ArgumentList \"run dev\" -WorkingDirectory frontend",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}

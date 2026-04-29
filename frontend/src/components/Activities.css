@@ -1,0 +1,21 @@
+.activity-card { background: white; padding: 3rem 2rem; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); text-align: center; max-width: 450px; width: 100%; margin: 2rem auto; }
+.activity-card h3 { font-size: 1.5rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+.activity-card p { color: var(--text-secondary); margin-bottom: 2rem; }
+.activity-card h4 { font-size: 1.2rem; color: var(--text-primary); margin-bottom: 1.5rem; }
+.quiz-options { display: flex; flex-direction: column; gap: 0.8rem; }
+.quiz-btn { background: #f3f4f6; color: var(--text-primary); padding: 1rem; border: 1px solid var(--border); font-size: 1rem; font-weight: 500; cursor: pointer; border-radius: 8px; transition: all 0.2s; }
+.quiz-btn:hover { background: #ecfdf5; border-color: var(--primary); color: var(--primary); }
+.timer-display { background: #ecfdf5; border-radius: 50%; width: 150px; height: 150px; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; border: 4px solid var(--primary); }
+.timer-display h1 { color: var(--primary); font-size: 3.5rem; margin: 0; font-weight: 800; }
+.start-btn { background: var(--primary); color: white; border: none; padding: 1rem 2rem; border-radius: 999px; cursor: pointer; font-size: 1.1rem; font-weight: 600; width: 100%; transition: all 0.2s; }
+.start-btn:hover:not(:disabled) { background: var(--primary-hover); transform: translateY(-2px); box-shadow: 0 4px 6px rgba(16,185,129,0.2); }
+.start-btn:disabled { background: #9ca3af; cursor: not-allowed; }
+
+.cta-button { padding: 1rem 1.5rem; border: none; border-radius: 8px; color: white; font-weight: 600; cursor: pointer; transition: 0.2s; font-size: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+.cta-button:hover { opacity: 0.9; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+
+.table-container { background: white; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); overflow: hidden; margin-top: 2rem; }
+.table-container table { width: 100%; border-collapse: collapse; text-align: left; }
+.table-container th { background: #f9fafb; padding: 1rem 1.5rem; font-size: 0.9rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); }
+.table-container td { padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); color: var(--text-primary); }
+.table-container tr:last-child td { border-bottom: none; }
